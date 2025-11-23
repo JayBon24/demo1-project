@@ -1,0 +1,12 @@
+targets:
+  - name: example_finance
+    base_url: https://example.com
+    list_path: /finance/news
+    rate_limit: 1.0
+    user_agent: DemoFinanceBot/0.1
+storage:
+  raw_dir: data/raw
+  parsed_dir: data/parsed
+  reports_dir: data/reports
+report:
+  timezone: Asia/Shanghai
